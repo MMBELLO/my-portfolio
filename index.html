@@ -5,13 +5,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Muhammad | Personal Website</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- Navigation -->
     <nav>
         <h2>My Website</h2>
 
@@ -24,12 +26,15 @@
         </ul>
     </nav>
 
-    <!-- Home Section -->
+    <!-- Home -->
     <section id="home" class="hero">
 
         <h1>Hello, I'm Muhammad</h1>
-<img src="image/profile.png" alt="My profile picture" class="profile-image">
-     
+
+        <img src="images/profile.png"
+             alt="My profile picture"
+             class="profile-image">
+
         <h2>Welcome to My Personal Website</h2>
 
         <p>
@@ -38,11 +43,13 @@
             Welcome to my digital space.
         </p>
 
-        <a href="#about" class="btn">Learn More About Me</a>
+        <a href="#about" class="btn">
+            Learn More About Me
+        </a>
 
     </section>
 
-    <!-- About Section -->
+    <!-- About -->
     <section id="about" class="about">
 
         <h2>About Me</h2>
@@ -58,44 +65,42 @@
 
     </section>
 
-  
-<!-- Services Section -->
-<section id="services" class="services">
+    <!-- Services -->
+    <section id="services" class="services">
 
-    <h2>My Services</h2>
+        <h2>My Services</h2>
 
-    <div class="service-container">
+        <div class="service-container">
 
-        <div class="card">
-            <h3>Web Design</h3>
-            <p>
-                I create attractive and user-friendly
-                website designs.
-            </p>
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>
+                    I create attractive and user-friendly
+                    website designs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Website Development</h3>
+                <p>
+                    I build responsive websites
+                    for individuals and businesses.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Website Maintenance</h3>
+                <p>
+                    I help maintain and improve
+                    existing websites.
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Website Development</h3>
-            <p>
-                I build responsive websites
-                for individuals and businesses.
-            </p>
-        </div>
+    </section>
 
-        <div class="card">
-            <h3>Website Maintenance</h3>
-            <p>
-                I help maintain and improve
-                existing websites.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- Skills Section -->
+    <!-- Skills -->
     <section id="skills" class="skills">
 
         <h2>My Skills</h2>
@@ -109,45 +114,60 @@
 
     </section>
 
-  
-<!-- Call To Action Section -->
-<section class="cta">
+    <!-- Call To Action -->
+    <section class="cta">
 
-    <h2>Ready to Build Your Website?</h2>
+        <h2>Ready to Build Your Website?</h2>
 
-    <p>
-        Let's work together to create
-        something amazing.
-    </p>
+        <p>
+            Let's work together to create
+            something amazing.
+        </p>
 
-    <a href="#contact" class="btn">
-        Contact Me Today
-    </a>
+        <a href="#contact" class="btn">
+            Contact Me Today
+        </a>
 
-</section>
+    </section>
 
+    <!-- Contact -->
+    <section id="contact" class="contact">
 
-    
-<!-- Contact Section -->
-<section id="contact" class="contact">
+        <h2>Contact Me</h2>
 
-    <h2>Contact Me</h2>
+        <p>I'd love to hear from you.</p>
 
-    <p>I'd love to hear from you.</p>
+        <form action="https://formsubmit.co/ngncoin@gmail.com"
+              method="POST">
 
-    <form action="https://formsubmit.co/ngncoin@gmail.com" method="POST">
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required>
 
-        <input type="text" name="name" placeholder="Your Name" required>
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required>
 
-        <input type="email" name="email" placeholder="Your Email" required>
+            <textarea
+                name="message"
+                placeholder="Your Message"
+                required></textarea>
 
-        <textarea name="message" placeholder="Your Message" required></textarea>
+            <input type="hidden"
+                   name="_subject"
+                   value="New Message From Muhammad's Website">
 
-        <button type="submit">Send Message</button>
+            <button type="submit">
+                Send Message
+            </button>
 
-    </form>
+        </form>
 
-</section>
+    </section>
 
     <!-- Footer -->
     <footer>
